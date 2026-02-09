@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Just For You 🤍</title>
+
+    <!-- CSS file link -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- LAYER 0 : ENTRY -->
+    <section class="layer active" id="layer-0">
+        <div class="content">
+            <h1>Hey Smita 🤍</h1>
+            <p>This is something made only for you.</p>
+            <button onclick="nextLayer()">Enter ✨</button>
+        </div>
+    </section>
+
+    <!-- LAYER 1 : GREETING -->
+    <section class="layer" id="layer-1">
+        <div class="content">
+            <h1>Before we begin…</h1>
+            <p>I just want to see you smile today 🙂</p>
+            <button onclick="nextLayer()">Okay 👀</button>
+        </div>
+    </section>
+
+
+
+    <!-- LAYER 2 : SUSPENSE QUESTIONS -->
+<section class="layer" id="layer-2">
+    <div class="content">
+        <h1 id="suspense-question"></h1>
+        <button onclick="nextSuspense()">Hmm 🤍</button>
+    </div>
+</section>
+
+
+<!-- LAYER 3 : EMOTIONAL BUILD-UP -->
+<section class="layer" id="layer-3">
+    <div class="content fade-in">
+        <h1>Okay… 🤍</h1>
+        <p>
+            Before I ask you something important,<br/>
+            I just want you to know this moment matters to me.
+        </p>
+        <button onclick="nextLayer()">I’m listening 🌸</button>
+    </div>
+</section>
+
+<!-- LAYER 4 : VALENTINE QUESTION -->
+<section class="layer" id="layer-4">
+    <div class="content fade-in">
+        <h1 id="valentine-question">Will you be my Valentine? 💖</h1>
+
+        <div class="btn-group">
+            <button id="yesBtn">YES 😍</button>
+            <button id="noBtn">NO 🙃</button>
+        </div>
+
+        <p id="valentine-message"></p>
+    </div>
+</section>
+
+
+<!-- LAYER 5 : CELEBRATION -->
+<section class="layer" id="layer-5">
+    <div class="content fade-in">
+        <h1>She said YESSS!!! 🥹❤️</h1>
+        <p id="final-message">
+            Smita 🤍<br/>
+            You just made me the happiest guy alive 😌<br/>
+            Valentine’s Day is officially booked 🌹✨
+        </p>
+        <p class="signature">
+            — Yours truly,<br/>
+            RaeesVikash 😎❤️
+        </p>
+    </div>
+
+    <!-- Hearts container -->
+    <div id="hearts-container"></div>
+</section>
+
+
+
+    <!-- JS file link -->
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    overflow: hidden;
+}
+
+/* All layers */
+.layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* Only active layer visible */
+.layer.active {
+    display: flex;
+}
+
+/* Content box */
+.content {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 30px 40px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+}
+
+.content h1 {
+    margin-bottom: 15px;
+}
+
+.content p {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    background-color: #ffffff;
+    color: #000000;
+    transition: 0.3s;
+}
+
+.btn-group {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+#noBtn {
+    position: relative;
+}
+
+
+#layer-0 {
+    background-image: url("../images/layer0.jpg");
+}
+
+#layer-1 {
+    background-image: url("../images/layer1.jpg");
+}
+
+#layer-2 {
+    background-image: url("../images/layer2.jpg");
+}
+
+#layer-3 {
+    background-image: url("../images/layer3.jpg");
+}
+
+#layer-4 {
+    background-image: url("../images/layer4.jpg");
+}
+
+#layer-5 {
+    background-image: url("../images/layer5.jpg");
+}
+
+
+
+
+.fade-in {
+    animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+#valentine-message {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.signature {
+    margin-top: 25px;
+    font-style: italic;
+    font-size: 16px;
+    opacity: 0.9;
+}
+#hearts-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp 6s linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+
